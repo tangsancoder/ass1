@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #99f;
+    font: 14px verdana, sans-serif;
+}
+main{
+    background-color: #ff9;
+    width: 960px;
+    margin: 0 auto;
+}
+header{
+    background-image: url(images/header.png);
+    background-repeat: no-repeat;
+    height: 130px;
+}
+/* navigation  */
+nav{
+    width: 960px;
+    background-color: #cff;
+    height: 40px;
+    border-bottom: 1px solid #666;
+}
+nav ul li{
+    list-style: none;
+    float: left;
+    position: relative;
+    background-color: #cff;
+}
+nav ul li a{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #000;
+    width: 159px;
+    padding: 5px 0 0;
+    display: block;
+    height: 35px;
+    line-height: 30px;
+    border-right: 1px solid #666;
+    text-decoration: none;
+    font-size: 12px;
+}
+nav ul li:last-child{
+    border-right: none;
+}
+nav li:hover{
+    background: #36f;
+}
+nav ul li a:hover{
+    color: #fff;
+}
+nav ul ul{
+    position: absolute;
+    visibility: hidden;
+    top: 40px;
+}
+nav ul li:hover ul{
+    visibility: visible;
+    border-right: none;
+}
+nav ul li ul li a{
+    border-bottom: 1px solid #666;
+    border-right: none;
+    height: auto;
+}
+nav ul li ul li:hover a{
+    background-color: #609;
+}
+/* content  */
+#content{
+    background: #ff9;
+    width: 600px;
+    float: left;
+}
+#content h2{
+    font-size: 20px;
+    color: #f95b5d;
+    padding: 10px;
+    display: block;
+    text-align: center;
+    text-shadow: 1px 1px #ccc;
+}
+#content p{
+    margin: 1px;
+    color: #000;
+}
+#developer{
+    position: absolute;
+    right: 20px;
+    bottom: 0px;
+    font-size: 16px;
+}
+/* aside  */
+aside{
+    background: #0f9;
+    width: 360px;
+    float: left;
+}
+aside h2{
+    font-size: 20px;
+    color: #f95b5d;
+    padding: 10px;
+    display: block;
+    text-align: center;
+    text-shadow: 1px 1px #ccc;
+}
+aside p{
+    margin: 1px;
+    color: #000;
+}
+.image{
+    float: left;
+    border: 1px solid #fff;
+    margin-right: 2px;
+}
+/* footer  */
+footer{
+    background: #0ff;
+    height: 30px;
+    position: relative;
+    overflow: hidden;
+    clear: both;
+    margin-bottom: 120px;
+}
+footer , p{
+    padding: 10px;
+    font-size: 16px;
+}
